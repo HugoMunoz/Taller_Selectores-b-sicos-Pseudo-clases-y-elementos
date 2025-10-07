@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="1SelectorElement.css">
+        <title>Selectores Básicos</title>
+</head>
+    
+    <div class="clase 1">Bienvenidos</div>
+    <div id="id1">Nuevo CSS 3</div>
+    <a href="#">examen aqui</a>
+    <a href="https://kahoot.it/">Juego para practicar</a>
+
+     <h2>Element Selector</h2>
+
+        <p>
+        Este es el primer párrafo de mi documento HTML. 
+        La etiqueta &lt;p&gt; define un bloque de texto como un párrafo independiente, 
+        y los navegadores automáticamente añaden un espacio (márgenes) antes y después de cada párrafo.
+        </p>
+
+        <p>
+        Este es un segundo párrafo. Puedes tener tantos párrafos como necesites 
+        para estructurar el contenido de tu página web.
+        </p>
+
+    <h2>Class Selector</h2>
+
+        <div class="destacado">Contenido destacado</div>
+
+    <h2>ID Selector</h2>
+
+        <div id="miElemento">Contenido con ID</div>.
+
+    <h2>Attribute Selector</h2>
+
+        <input type="text" placeholder="Escribe aquí">
+        <input type="password" placeholder="Contraseña">
+        <a href="https://kahoot.it/" type="text">Enviar</a>
+
+    <h2>Selector Universal</h2>
+
+        <p>Este es un párrafo con estilo universal.</p>
+        <div>Este es un div con estilo universal.</div>
+        <span>Este es un span con estilo universal.</span>
+
+    <h2>Selector Combinadores descendientes</h2>
+
+                <ul class="container">
+                    <li>Hijo clase container</li>
+                    <li>Hijo 2 clase container</li>
+                </ul>
+    
+    <h2>Selector Combinador de hijo directo</h2>
+
+        <div class="container1">
+            <p>Este párrafo cambia de color</p>
+            <p>Este párrafo tambien cambia de color</p>
+        </div>
+        <div>
+            <p>como no es hijo directo, no cambia</p>
+        </div>
+
+    <h2>Selector Combinador de elementos adyacentes</h2>
+        
+        <div>Esta es una división.</div>
+            <p>Este párrafo está justo después del div y se colorea.</p>
+            <p>Este párrafo no está adyacente a ningún div.</p>
+        
+        <div>Otro div.</div>
+            <p>Se colorea y no afecta al siguiente párrafo.</p>
+            <p>Este tampoco se colorea porque no está justo después del div.</p>
+
+    <h2>Selector Combinador general de hermanos</h2>
+
+        <div>Esta es una división.</div>
+            <p>Este párrafo está justo después del div y se colorea.</p>
+            <p>Este párrafo es hermano del div y se colorea.</p>
+            <p>Este también es hermano del div y se colorea.</p>
+
+            <span>Este no se ve afectado.</span>
+
+            <section>
+                <p>Este no se colorea porque no está dentro de un div como hermano anterior.</p>
+            </section>
+    
+</body>
+</html>

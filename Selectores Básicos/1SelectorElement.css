@@ -1,0 +1,60 @@
+*{
+
+    background-color: blue;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+div{
+    background-color: lightseagreen;
+}
+
+.destacado{
+    background-color: yellow;
+    color: black;
+    font-weight: bold;
+}
+
+#miElemento {
+  border: 2px solid red;
+  font-style: italic;
+}
+
+a[href="https://kahoot.it/"]{
+
+    background-color: lightgrey;
+}
+
+input[type="text"] {
+  background-color: lightsalmon;
+  color: red;
+}
+
+a[type="text"] {
+  color: green;
+}
+
+* {
+  background-color: lightblue;
+}
+
+.container li {
+  color: darkred;
+}
+
+.container > p {
+  color: blue;
+}
+
+div + p {
+  color: rgb(146, 211, 27);
+}
+
+div ~ p {
+  color: darkorange;
+}
+
+
+

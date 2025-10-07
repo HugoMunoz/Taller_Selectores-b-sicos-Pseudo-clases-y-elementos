@@ -1,0 +1,120 @@
+/* Estilo base para todos los enlaces */
+a {
+    color: royalblue;
+    text-decoration: none;
+    transition: color 0.3s ease; /* Transición suave */
+  }
+
+  /* Enlace cuando el mouse pasa por encima */
+  a:hover {
+    color: crimson;
+    cursor: pointer; /* Cambia el cursor */
+  }
+
+  /* Enlaces visitados */
+  a:visited {
+    color: darkslateblue;
+  }
+
+
+  /* 1. Cambio de color en botón al pasar el mouse */
+  button {
+    background-color: steelblue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+
+  button:hover {
+    background-color: darkorange;
+  }
+
+  /* 2. Animación de aumento de tamaño en imagen */
+  img {
+    width: 200px;
+    transition: transform 0.3s ease;
+  }
+
+  img:hover {
+    transform: scale(1.1); /* Aumenta el tamaño al 110% */
+  }
+
+  /* 3. Cambio de fondo en un elemento al hacer hover */
+  .caja {
+    background-color: lightgray;
+    padding: 20px;
+    width: 300px;
+    transition: background-color 0.3s ease;
+  }
+
+  .caja:hover {
+    background-color: palegreen;
+  }
+
+
+
+
+  /* ejercicio 12 */
+
+  /* Estilo cuando el input está enfocado */
+  input:focus {
+    border: 2px solid #0077cc;
+    background-color: #eef;
+  }
+
+  /* Estilo cuando el input está activo (clic sostenido) */
+  input:active {
+    background-color: #ddf;
+  }
+
+  /* Estilo del cursor en textarea */
+  textarea:focus {
+    cursor: text;
+    background-color: #f9f9f9;
+  }
+
+  /* Primera letra del input (solo visible si hay texto) */
+  input::first-letter {
+    font-weight: bold;
+    color: red;
+  }
+
+
+  /* ejercicio 13 */
+
+  /* Flecha al final de cada elemento */
+  .lista-personalizada li::after {
+    content: " ➤";
+    color: #0077cc;
+  }
+
+  /* Indicador personalizado antes del elemento */
+  .lista-personalizada li::before {
+    content: "• ";
+    color: #555;
+  }
+
+  /* Contador antes de cada elemento ordenado */
+  .lista-contador li::before {
+    counter-increment: contador;
+    font-weight: bold;
+  }
+  
+  /* ejercicio 14 */
+
+    /* Estilo para el elemento activo en un menú */
+  .menu li.activo {
+    background-color: #0077cc;
+    color: white;
+    font-weight: bold;
+  }
+
+  /* Efecto (hover) al seleccionar elementos de lista */
+  .lista-hover li:hover {
+    background-color: #eef;
+    cursor: pointer;
+    transform: translateX(5px);
+    transition: all 0.3s ease;
+  }
